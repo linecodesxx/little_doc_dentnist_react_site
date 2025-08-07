@@ -1,0 +1,13 @@
+.specs-card-container{
+    border-radius:10px;
+    border-color:black;
+    border-size:100px;
+    zIndex:999;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    padding:100px;
+    margin-right:100px;
+    margin:auto;
+}

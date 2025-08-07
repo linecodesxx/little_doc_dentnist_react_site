@@ -1,0 +1,64 @@
+.call_button {
+    background-color: #5a3825;
+    color:#fffdf7;
+    font-size:32px;
+    text-align:center;
+    position:absolute;
+    width:248px;
+    border-radius:64px;
+    height: 70px;
+    margin-left: 1250px;
+    transition: background-color 0.3s ease-in, color 0.3s ease-in;
+}
+
+
+.call_button:hover {
+  background-color:#402417;
+
+}
+
+.cons_button {
+    background-color: #a67c52;
+    color:#fffdf7;
+    font-size:32px;
+    text-align:center;
+    position:absolute;
+    width:246px;
+    border-radius:64px;
+    height: 76px;
+    margin-left:-300px;
+    margin-top:15px;
+    transition: background-color 0.3s ease-in, color 0.3s ease-in;
+
+}
+
+.cons_button:hover {
+  background-color: #845c3a;
+
+}
+
+
+/*
+.call_button, .cons_button {
+    background-color: #8b6f4e;
+    color: #fffdf7;
+    font-size: 24px;
+    text-align: center;
+    width: 240px;
+    height: 64px;
+    border-radius: 48px;
+    border: none;
+    box-shadow: 0 6px 12px rgba(90, 62, 43, 0.1);
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+    cursor: pointer;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.call_button:hover, .cons_button:hover {
+    background-color: #5a3e2b;
+    transform: translateY(-2px);
+}
+*/

@@ -1,0 +1,12 @@
+html, body {
+  height: 100%;
+  min-height: 100%;
+  margin-top: 80px;
+  margin: 0;
+  padding: 0; 
+  background-repeat: no-repeat;
+  background-size: 100% 100%;    
+  background-attachment: fixed;
+  background-size: cover;
+  background: #ffff;
+}

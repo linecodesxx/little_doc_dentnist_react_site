@@ -1,0 +1,14 @@
+.about-main > h1{
+    font-size: 64px;
+    text-align:center;
+    color: #6b8f4e;
+    margin-top:80px;
+}
+
+.about-main > .gallery-container{
+    border-radius:10px;
+    border-color:black;
+    border-size:100px;
+    zIndex:999;
+    overflow: hidden;
+}
